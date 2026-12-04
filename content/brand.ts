@@ -32,7 +32,7 @@ export const brand = {
       "https://www.linkedin.com/company/ikevar",
 
     youtube:
-      "https://www.youtube.com/@ikevar",
+      "https://www.youtube.com/@contactikevar",
 
     x:
       "https://x.com/ikevar",
