@@ -29,7 +29,7 @@ export const brand = {
 
   social: {
     linkedin:
-      "https://www.linkedin.com/company/ikevar",
+      "https://www.linkedin.com/company/113012228/",
 
     youtube:
       "https://www.youtube.com/@contactikevar",
